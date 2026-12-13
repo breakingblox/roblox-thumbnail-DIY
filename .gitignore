@@ -1,0 +1,15 @@
+# Your keys and settings
+.env
+.env.*
+!.env.example
+# Pictures you make
+output/
+node_modules/
+# Type-checking tools (npm run check)
+.typecheck/
+.DS_Store
+Thumbs.db
+
+# Your own style examples (see my-refs/README.md)
+my-refs/*
+!my-refs/README.md
